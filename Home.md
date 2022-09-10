@@ -9,7 +9,7 @@
 Stet-by-Step Tutorial
 
 1. [Setup Serverless Stack (SST)](wiki/01-Setup-SST)
-2. [Bucket, Queue, and EventBus](wiki/02-Bucket-Queue-EventBus)
+2. [Bucket, Queue, and Event Bus](wiki/02-Bucket-Queue-Event-Bus)
 3. [Rekognition](wiki/03-Rekognition)
 4. [Dynamo DB and API Gateway](wiki/04-Dynamo-DB-API-Gateway)
 5. [Setup React Frontend](wiki/05-Setup-React)
