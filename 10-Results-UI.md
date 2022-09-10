@@ -1,0 +1,134 @@
+# Results UI
+
+### Create Results component
+
+```bash
+code ./frontend/src/components/Results.tsx
+```
+
+```tsx
+import { useEffect, useRef } from "react";
+import { Item } from "../../../types/Item";
+import { useFetch } from "../hooks/useFetch";
+import { usePooling } from "../hooks/usePooling";
+import { useAppContext } from "../contexts/AppContext";
+import { ResultsItem } from "./ResultsItem";
+import { Status } from "./Status";
+
+type Result = {
+  Items: Item[];
+};
+
+const poolingInterval = 3_000;
+
+export const Results: React.FC = () => {
+  const { uploadId, setSelectedItem } = useAppContext();
+
+  const { fetchItems, fetching, result, error } = useFetch<Result>(
+    import.meta.env.VITE_API_URL
+  );
+
+  const resultRef = useRef(result);
+  resultRef.current = result;
+
+  const findUploadIdInResult = () => {
+    return resultRef.current?.Items.find((item) => item.id === uploadId);
+  };
+
+  const poolingCallback = () => {
+    setSelectedItem(findUploadIdInResult());
+  };
+
+  const { pooling } = usePooling({
+    startTrigger: Boolean(uploadId),
+    action: fetchItems,
+    stopConditional: findUploadIdInResult,
+    callback: poolingCallback,
+    interval: poolingInterval,
+  });
+
+  useEffect(() => {
+    fetchItems();
+  }, []);
+
+  return (
+    <div id="results">
+      <Status
+        status={[
+          {
+            condition: fetching,
+            message: "Loading...",
+          },
+          {
+            condition: pooling,
+            message: `Next fetch in ${poolingInterval / 1000}s...`,
+          },
+        ]}
+      />
+      <h2>Results ({result?.Items ? result.Items.length : "..."})</h2>
+      {error ? (
+        <div className="box error">{error.message}</div>
+      ) : (
+        <div className="scrollable">
+          <ul className="results">
+            {result?.Items?.map((item) => (
+              <ResultsItem key={item.id} item={item} />
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+};
+```
+
+### Create ResultsItem component
+
+```bash
+code ./frontend/src/components/ResultsItem.tsx
+```
+
+```tsx
+/// <reference types="vite-plugin-svgr/client" />
+
+import moment from "moment";
+import { Item } from "../../../types/Item";
+import { useAppContext } from "../contexts/AppContext";
+import { ReactComponent as Arrow } from "../assets/arrow.svg";
+
+type ResultsItemProps = {
+  item: Item;
+};
+
+export const ResultsItem: React.FC<ResultsItemProps> = ({ item }) => {
+  const { selectedItem, setSelectedItem, setUploadId } = useAppContext();
+
+  const getItemClassName = (item: Item) => {
+    const classes = [
+      selectedItem?.id === item.id ? "selected" : "",
+      item.error ? "error" : "success",
+    ];
+    return classes.join(" ");
+  };
+
+  const handleItemClick = (item: Item) => {
+    setSelectedItem(item);
+    setUploadId(undefined);
+  };
+
+  return (
+    <li
+      className={getItemClassName(item)}
+      onClick={() => handleItemClick(item)}
+    >
+      <div>
+        <div className="date">
+          {moment(item.createdAt).format("YYYY-MM-DD HH:mm:ss")}
+        </div>
+        <div className="id">{item.id}</div>
+      </div>
+      <Arrow />
+    </li>
+  );
+};
+```
