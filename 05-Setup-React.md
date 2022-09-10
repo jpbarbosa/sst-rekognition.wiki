@@ -66,3 +66,15 @@ npm create vite@latest frontend -- --template react-ts
 cd ./frontend
 npm install
 ```
+
+### Install additional packages
+
+```bash
+npm install axios moment vite-plugin-svgr
+```
+
+### Clean frontend directory
+
+```bash
+...
+```
