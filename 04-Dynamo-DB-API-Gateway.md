@@ -121,6 +121,20 @@ export const createApi: CreateApi = (stack, { table }) => {
 };
 ```
 
+### Update resources index
+
+```bash
+code ./stacks/resources/index.ts
+```
+
+```ts
+export * from "./api";
+export * from "./bucket";
+export * from "./bus";
+export * from "./queue";
+export * from "./table";
+```
+
 ### Update stack
 
 ```bash
