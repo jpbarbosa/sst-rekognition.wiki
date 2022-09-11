@@ -63,9 +63,10 @@ export const handler: SQSHandler = async (sqsEvent) => {
     const { key } = detail.object;
     try {
       const labels = await getLabels(detail);
+      console.log(labels);
     } catch (error) {
       const awsError = error as AWSError;
-      await saveLabels(key, undefined, awsError);
+      console.log(awsError);
     } finally {
       await deleteImage(detail);
     }
