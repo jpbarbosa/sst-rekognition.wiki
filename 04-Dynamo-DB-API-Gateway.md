@@ -202,7 +202,7 @@ export function MyStack({ stack }: StackContext) {
 ### Create results handler
 
 ```bash
-code ./services/functions/results.handler
+code ./services/functions/results.ts
 ```
 
 ```ts
