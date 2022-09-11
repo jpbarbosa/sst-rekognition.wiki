@@ -97,6 +97,18 @@ export const createBus: CreateBus = (stack: Stack, { bucket, queue }) =>
   });
 ```
 
+### Update resources index
+
+```bash
+code ./stacks/resources/index.ts
+```
+
+```ts
+export * from "./bucket";
+export * from "./queue";
+export * from "./bus";
+```
+
 ### Update stack
 
 ```bash
