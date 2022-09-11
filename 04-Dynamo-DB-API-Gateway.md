@@ -138,7 +138,7 @@ export * from "./table";
 ### Update stack
 
 ```bash
-./stacks/MyStack.ts
+code ./stacks/MyStack.ts
 ```
 
 ```ts
