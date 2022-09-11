@@ -46,7 +46,7 @@ export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
     },
   });
 
-  queue.attachPermissions([table, bucket]);
+  queue.attachPermissions([bucket, table]);
 
   return queue;
 };
