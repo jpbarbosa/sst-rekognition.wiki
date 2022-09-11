@@ -12,11 +12,9 @@ import {
   S3ObjectCreatedNotificationEventDetail,
   SQSHandler,
 } from "aws-lambda";
-import { AWSError, DynamoDB, Rekognition, S3 } from "aws-sdk";
+import { AWSError, Rekognition, S3 } from "aws-sdk";
 
 const rekognition = new Rekognition();
-
-const dynamoDb = new DynamoDB.DocumentClient();
 
 const s3 = new S3();
 
