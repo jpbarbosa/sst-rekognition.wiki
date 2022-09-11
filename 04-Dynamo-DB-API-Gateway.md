@@ -251,9 +251,4 @@ npm start
 open https://console.sst.dev/sst-rekognition/sst-jp/local
 ```
 
-<table>
-  <tr>
-    <td>IMG</td>
-    <td>IMG</td>
-  </tr>
-<table>
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/189547963-99730fcf-6941-4ac4-970a-768e5d7fef65.png">
