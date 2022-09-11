@@ -73,8 +73,123 @@ npm install
 npm install axios moment vite-plugin-svgr
 ```
 
+### Configure vite-plugin-svgr
+
+```bash
+./frontend/vite.config.ts
+```
+
+```ts
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import svgr from "vite-plugin-svgr";
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react(), svgr()],
+  define: {
+    global: {},
+  },
+});
+```
+
 ### Clean frontend directory
 
 ```bash
 ...
 ```
+
+### Create header component
+
+```bash
+code ./frontend/src/components/Header.tsx
+```
+
+```tsx
+/// <reference types="vite-plugin-svgr/client" />
+
+import { ReactComponent as Rekognition } from "../assets/rekognition.svg";
+
+export const Header: React.FC = () => {
+  return (
+    <header>
+      <div className="title">
+        <Rekognition />
+        <div>
+          <h1>SST Rekognition</h1>
+          <p className="subtitle">
+            An event-driven app to label images on top of AWS
+          </p>
+        </div>
+      </div>
+      <div>
+        <a
+          href="https://github.com/jpbarbosa/sst-rekognition"
+          target="_blank"
+          className="button"
+        >
+          GitHub
+        </a>
+      </div>
+    </header>
+  );
+};
+```
+
+### Create status component
+
+```bash
+bash ./frontend/src/components/Status.tsx
+```
+
+```tsx
+import React from "react";
+
+type StatusItem = {
+  condition: boolean;
+  message: string;
+};
+
+type StatusProps = {
+  status: StatusItem[];
+};
+
+export const Status: React.FC<StatusProps> = ({ status }) => {
+  const renderStatus = () => {
+    for (const item of status) {
+      if (item.condition) {
+        return (
+          <div className="status">
+            <div className="message">{item.message}</div>
+          </div>
+        );
+      }
+    }
+  };
+
+  return <>{renderStatus()}</>;
+};
+```
+
+### Create/Change app component
+
+```bash
+
+```
+
+```tsx
+import { Header } from "./components/Header";
+
+function App() {
+  return (
+    <div id="app">
+      <AppContextProvider>
+        <Header />
+        <div className="content"></div>
+      </AppContextProvider>
+    </div>
+  );
+}
+
+export default App;
+``` 
