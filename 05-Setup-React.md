@@ -70,7 +70,7 @@ npm install
 ### Install additional packages
 
 ```bash
-npm install axios moment vite-plugin-svgr
+npm install @serverless-stack/static-site-env axios moment vite-plugin-svgr
 ```
 
 ### Configure vite-plugin-svgr
