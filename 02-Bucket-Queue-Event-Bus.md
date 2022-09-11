@@ -99,3 +99,24 @@ export const createBus: CreateBus = (stack: Stack, { bucket, queue }) =>
     },
   });
 ```
+
+### Update stack
+
+```bash
+./stacks/MyStack.ts
+```
+
+```ts
+import { StackContext } from "@serverless-stack/resources";
+import {
+  createBucket,
+  createQueue,
+  createBus,
+} from "./resources";
+
+export function MyStack({ stack }: StackContext) {
+  const bucket = createBucket(stack);
+  const queue = createQueue(stack, { bucket, table });
+  const bus = createBus(stack, { bucket, queue });
+}
+```
