@@ -3,7 +3,7 @@
 ### Create a new SST project
 
 ```bash
-npx create-sst@latest sst-rekognition
+npx create-sst@latest --template=minimal/typescript-starter sst-rekognition
 cd sst-rekognition
 npm install
 ```
