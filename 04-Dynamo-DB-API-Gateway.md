@@ -198,3 +198,22 @@ export function MyStack({ stack }: StackContext) {
   });
 }
 ```
+
+### Deploy infrastructure changes
+
+```bash
+npm start
+```
+
+### Test saving using SST Console
+
+```
+open https://console.sst.dev/sst-rekognition/sst-jp/local
+```
+
+<table>
+  <tr>
+    <td>IMG</td>
+    <td>IMG</td>
+  </tr>
+<table>
