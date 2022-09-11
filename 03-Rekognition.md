@@ -38,29 +38,6 @@ const getLabels = async ({
   return labels;
 };
 
-const saveLabels = async (
-  key: string,
-  labels?: Rekognition.Types.DetectLabelsResponse,
-  error?: AWSError
-) => {
-  try {
-    const params = {
-      TableName: String(process.env.table),
-      Item: {
-        id: key,
-        createdAt: Date.now(),
-        labels,
-        error,
-      },
-    };
-    const result = await dynamoDb.put(params).promise();
-    console.log("Labels have been saved");
-    return result;
-  } catch (error) {
-    console.log(error);
-  }
-};
-
 const deleteImage = async ({
   bucket,
   object,
@@ -86,7 +63,6 @@ export const handler: SQSHandler = async (sqsEvent) => {
     const { key } = detail.object;
     try {
       const labels = await getLabels(detail);
-      await saveLabels(key, labels);
     } catch (error) {
       const awsError = error as AWSError;
       await saveLabels(key, undefined, awsError);
