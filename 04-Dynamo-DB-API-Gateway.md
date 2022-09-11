@@ -18,6 +18,41 @@ export const createTable = (stack: Stack) =>
   });
 ```
 
+### Update queue
+
+```bash
+code ./stacks/resources/queue.ts
+```
+
+```ts
+import { ..., Table } from "@serverless-stack/resources";
+...
+
+type CreateQueueOptions = { bucket: Bucket; table: Table };
+
+...
+
+export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
+  ...
+
+  const queue = new Queue(stack, "queue", {
+    consumer: {
+      function: {
+        ...
+        environment: {
+          table: table.tableName,
+        },
+      },
+    },
+  });
+
+  queue.attachPermissions([table, bucket]);
+
+  return queue;
+};
+
+```
+
 ### Save process on table
 
 ```bash
