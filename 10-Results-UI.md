@@ -170,3 +170,31 @@ export const useFetch = <T>(url: string) => {
   };
 };
 ```
+
+### Add results component to the app
+
+```bash
+code ./frontend/src/App.tsx
+```
+
+```tsx
+import { Header } from "./components/Header";
+import { Upload } from "./components/Upload";
+import { Results } from "./components/Results";
+
+function App() {
+  return (
+    <div id="app">
+      <AppContextProvider>
+        <Header />
+        <div className="content">
+          <Upload />
+          <Results />
+        </div>
+      </AppContextProvider>
+    </div>
+  );
+}
+
+export default App;
+```
