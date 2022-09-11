@@ -38,3 +38,17 @@ code ./.prettierrc.json
   "singleQuote": false
 }
 ```
+
+### Ensure AWS target region
+
+```bash
+code ./sst.json
+```
+
+```json
+{
+  "name": "sst-rekognition",
+  "region": "us-east-1",
+  "main": "stacks/index.ts"
+}
+```
