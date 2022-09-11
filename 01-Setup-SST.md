@@ -27,7 +27,7 @@ npm install uuid
   * `index.ts`
 * `types`
 
-### Ensure Prettier Double Quotes
+### Ensure Prettier double quotes
 
 ```bash
 code ./.prettierrc.json
