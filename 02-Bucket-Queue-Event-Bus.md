@@ -100,7 +100,7 @@ export const createBus: CreateBus = (stack: Stack, { bucket, queue }) =>
 ### Update stack
 
 ```bash
-./stacks/MyStack.ts
+code ./stacks/MyStack.ts
 ```
 
 ```ts
