@@ -170,7 +170,7 @@ export const useUpload = ({ region, credentials, bucket }: UseUploadParams) => {
 };
 ```
 
-### Add component to the app
+### Add upload component to the app
 
 ```bash
 code ./frontend/src/App.tsx
