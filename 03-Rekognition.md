@@ -73,3 +73,28 @@ export const handler: SQSHandler = async (sqsEvent) => {
   });
 };
 ```
+
+### Deploy the infrastructure
+
+The first start should take several minutes as many AWS resources need to be created (it has taken 10 minutes for me). Make sure to insert AWS credentials alias correctly according to your `~/.aws/credentials` file.
+
+```bash
+npm start
+```
+
+### Test Rekognition using SST Console
+
+```
+open https://console.sst.dev/sst-rekognition/sst-jp/local
+```
+
+<table>
+  <tr>
+    <td>
+<img width="640" alt="image" src="https://user-images.githubusercontent.com/2099381/189547173-fb97caa8-2153-4bb7-a329-b6519aa6d93f.png">
+</td>
+    <td>
+<img width="640" alt="image" src="https://user-images.githubusercontent.com/2099381/189547182-f77a15b4-8b79-46bd-b048-9bc1cd4d6a24.png">
+</td>
+  </tr>
+<table>
