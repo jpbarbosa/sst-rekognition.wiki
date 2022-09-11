@@ -91,7 +91,7 @@ export const handler: SQSHandler = async (sqsEvent) => {
 ### Create API Gateway
 
 ```bash
-./stacks/resources/api.ts
+code ./stacks/resources/api.ts
 ```
 
 ```ts
