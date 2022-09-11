@@ -1,6 +1,6 @@
 # Labels UI
 
-### Create Labels component
+### Create labels component
 
 ```bash
 code ./frontend/src/components/Labels.tsx
@@ -42,7 +42,7 @@ export const Labels: React.FC = () => {
 };
 ```
 
-### Create LabelsItem component
+### Create labels item component
 
 ```bash
 code ./frontend/src/components/LabelsItem.tsx
