@@ -1,6 +1,6 @@
 # Bucket, Queue, and Event Bus
 
-### Bucket
+### Create bucket
 
 ```bash
 code ./stacks/resources/bucket.ts
@@ -20,7 +20,7 @@ export const createBucket = (stack: Stack) =>
   });
 ```
 
-### Queue
+### Create queue
 
 ```bash
 code ./stacks/resources/queue.ts
@@ -58,7 +58,7 @@ export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
 };
 ```
 
-### Event Bus
+### Create event bus
 
 ```bash
 code ./stacks/resources/bus.ts
