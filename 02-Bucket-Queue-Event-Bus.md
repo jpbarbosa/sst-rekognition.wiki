@@ -27,14 +27,14 @@ code ./stacks/resources/queue.ts
 ```
 
 ```ts
-import { Queue, Stack, Table, Bucket } from "@serverless-stack/resources";
+import { Queue, Stack, Bucket } from "@serverless-stack/resources";
 import { PolicyStatement } from "aws-cdk-lib/aws-iam";
 
-type CreateQueueOptions = { bucket: Bucket; table: Table };
+type CreateQueueOptions = { bucket: Bucket };
 
 type CreateQueue = (stack: Stack, options: CreateQueueOptions) => Queue;
 
-export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
+export const createQueue: CreateQueue = (stack: Stack, { bucket }) => {
   const queuePolicy = new PolicyStatement({
     actions: ["rekognition:*"],
     resources: ["*"],
@@ -45,14 +45,11 @@ export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
       function: {
         handler: "functions/process.handler",
         initialPolicy: [queuePolicy],
-        environment: {
-          table: table.tableName,
-        },
       },
     },
   });
 
-  queue.attachPermissions([table, bucket]);
+  queue.attachPermissions([bucket]);
 
   return queue;
 };
@@ -116,7 +113,7 @@ import {
 
 export function MyStack({ stack }: StackContext) {
   const bucket = createBucket(stack);
-  const queue = createQueue(stack, { bucket, table });
+  const queue = createQueue(stack, { bucket });
   const bus = createBus(stack, { bucket, queue });
 }
 ```
