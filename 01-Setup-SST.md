@@ -8,6 +8,12 @@ cd sst-rekognition
 npm install
 ```
 
+### Install additional packages
+
+```bash
+npm install uuid
+```
+
 ### Project structure
 
 * `frontend` (React app)
@@ -20,3 +26,15 @@ npm install
   * `MyStack.ts`
   * `index.ts`
 * `types`
+
+### Ensure Prettier Double Quotes
+
+```bash
+code ./.prettierrc.json
+```
+
+```json
+{
+  "singleQuote": false
+}
+```
