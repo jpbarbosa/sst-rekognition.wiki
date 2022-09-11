@@ -1,6 +1,6 @@
 # Dynamo DB and API Gateway
 
-### DynamoDB
+### Create DynamoDB
 
 ```bash
 code ./stacks/resources/table.ts
@@ -18,7 +18,77 @@ export const createTable = (stack: Stack) =>
   });
 ```
 
-### API Gateway
+### Save process on table
+
+```bash
+code ./services/functions/process.ts
+```
+
+```ts
+import {
+  S3ObjectCreatedNotificationEvent,
+  S3ObjectCreatedNotificationEventDetail,
+  SQSHandler,
+} from "aws-lambda";
+import { AWSError, DynamoDB, Rekognition, S3 } from "aws-sdk";
+
+const rekognition = new Rekognition();
+
+const dynamoDb = new DynamoDB.DocumentClient();
+
+const s3 = new S3();
+
+const getLabels = async (...) => {
+  ...
+};
+
+const saveLabels = async (
+  key: string,
+  labels?: Rekognition.Types.DetectLabelsResponse,
+  error?: AWSError
+) => {
+  try {
+    const params = {
+      TableName: String(process.env.table),
+      Item: {
+        id: key,
+        createdAt: Date.now(),
+        labels,
+        error,
+      },
+    };
+    const result = await dynamoDb.put(params).promise();
+    console.log("Labels have been saved");
+    return result;
+  } catch (error) {
+    console.log(error);
+  }
+};
+
+const deleteImage = async (...) => {
+  ...
+};
+
+export const handler: SQSHandler = async (sqsEvent) => {
+  sqsEvent.Records.forEach(async (record) => {
+    const { detail }: S3ObjectCreatedNotificationEvent = JSON.parse(
+      record.body
+    );
+    const { key } = detail.object;
+    try {
+      const labels = await getLabels(detail);
+      await saveLabels(key, labels);
+    } catch (error) {
+      const awsError = error as AWSError;
+      await saveLabels(key, undefined, awsError);
+    } finally {
+      await deleteImage(detail);
+    }
+  });
+};
+```
+
+### Create API Gateway
 
 ```bash
 ./stacks/resources/api.ts
@@ -51,7 +121,7 @@ export const createApi: CreateApi = (stack, { table }) => {
 };
 ```
 
-### Update Stack
+### Update stack
 
 ```bash
 ./stacks/MyStack.ts
