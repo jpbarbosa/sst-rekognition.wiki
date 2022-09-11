@@ -31,6 +31,17 @@ export const createAuth: CreateAuth = (stack, { bucket }) => {
 };
 ```
 
+### Update resources index
+
+```bash
+code ./stacks/resources/index.ts
+```
+
+```ts
+...
+export * from "./auth";
+```
+
 ### Update stack
 
 ```bash
