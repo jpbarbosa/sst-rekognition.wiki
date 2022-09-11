@@ -1,6 +1,6 @@
 # Results UI
 
-### Create Results component
+### Create results component
 
 ```bash
 code ./frontend/src/components/Results.tsx
@@ -82,7 +82,7 @@ export const Results: React.FC = () => {
 };
 ```
 
-### Create ResultsItem component
+### Create results item component
 
 ```bash
 code ./frontend/src/components/ResultsItem.tsx
@@ -130,5 +130,43 @@ export const ResultsItem: React.FC<ResultsItemProps> = ({ item }) => {
       <Arrow />
     </li>
   );
+};
+```
+
+### Create fetch hook
+
+```bash
+code ./frontend/src/hooks/useFetch.ts
+```
+
+```ts
+import { useState } from "react";
+import axios, { AxiosError } from "axios";
+
+export const useFetch = <T>(url: string) => {
+  const [fetching, setFetching] = useState(false);
+  const [result, setResult] = useState<T | undefined>();
+  const [error, setError] = useState<AxiosError | undefined>(undefined);
+
+  const fetchItems = async () => {
+    try {
+      setError(undefined);
+      setFetching(true);
+      const response = await axios.get(url);
+      setResult(response.data);
+      setFetching(false);
+    } catch (e) {
+      setError(e as AxiosError);
+    } finally {
+      setFetching(false);
+    }
+  };
+
+  return {
+    fetchItems,
+    fetching,
+    result,
+    error,
+  };
 };
 ```
