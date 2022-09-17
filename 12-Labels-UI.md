@@ -82,9 +82,7 @@ code ./frontend/src/App.tsx
 ```
 
 ```tsx
-import { Header } from "./components/Header";
-import { Upload } from "./components/Upload";
-import { Results } from "./components/Results";
+...
 import { Labels } from "./components/Labels";
 
 function App() {
