@@ -233,6 +233,7 @@ export default App;
 ### Download required assets
 
 ```
+(cd ./frontend/src && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/index.css)
 (cd ./frontend/public && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/public/rekognition.svg)
 (cd ./frontend/src/assets && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/assets/rekognition.svg)
 (cd ./frontend/src/assets && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/assets/arrow.svg)
