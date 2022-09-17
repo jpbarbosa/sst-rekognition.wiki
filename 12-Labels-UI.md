@@ -102,3 +102,7 @@ function App() {
 
 export default App;
 ```
+
+### Running the App
+
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190879176-30c69b8c-dffa-4abf-bd0a-7db350693838.png">
