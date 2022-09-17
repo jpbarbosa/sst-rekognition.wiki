@@ -51,6 +51,7 @@ code ./frontend/src/App.tsx
 ```
 
 ```tsx
+import React from "react";
 import { Header } from "./components/Header";
 import { AppContextProvider } from "./contexts/AppContext";
 
