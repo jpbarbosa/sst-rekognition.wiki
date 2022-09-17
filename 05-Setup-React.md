@@ -191,15 +191,14 @@ code ./frontend/src/App.tsx
 ```
 
 ```tsx
+import React from "react";
 import { Header } from "./components/Header";
 
 function App() {
   return (
     <div id="app">
-      <AppContextProvider>
-        <Header />
-        <div className="content"></div>
-      </AppContextProvider>
+      <Header />
+      <div className="content"></div>
     </div>
   );
 }
