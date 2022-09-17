@@ -26,6 +26,7 @@ export const createSite: CreateSite = (stack: Stack, { api, bucket }) =>
     path: "frontend",
     environment: {
       VITE_API_URL: api.url,
+      VITE_API_REGION: stack.region,
       VITE_API_BUCKET_NAME: bucket.bucketName,
     },
   });
