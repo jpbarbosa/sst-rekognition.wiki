@@ -73,17 +73,14 @@ export function MyStack({ stack }: StackContext) {
 ### Create a new React app with Vite  
 
 ```bash
-cd ./
 npm create vite@latest frontend -- --template react-ts
-cd ./frontend
-npm install
+(cd ./frontend && npm install)
 ```
 
 ### Install additional packages
 
 ```bash
-npm install @serverless-stack/static-site-env axios moment vite-plugin-svgr
-cd ../
+(cd ./frontend && npm install @serverless-stack/static-site-env axios moment vite-plugin-svgr)
 ```
 
 ### Configure vite-plugin-svgr
