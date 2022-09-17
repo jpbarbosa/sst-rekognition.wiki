@@ -59,8 +59,7 @@ function App() {
     <div id="app">
       <AppContextProvider>
         <Header />
-        <div className="content">
-        </div>
+        <div className="content"></div>
       </AppContextProvider>
     </div>
   );
