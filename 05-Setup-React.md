@@ -233,9 +233,9 @@ export default App;
 ### Download required assets
 
 ```
-wget -P ./frontend/public https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/public/rekognition.svg
-wget -P ./frontend/src/assets https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/src/assets/rekognition.svg
-wget -P ./frontend/src/assets https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/src/assets/arrow.svg
+(cd ./frontend/public && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/public/rekognition.svg)
+(cd ./frontend/src/assets && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/assets/rekognition.svg)
+(cd ./frontend/src/assets && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/assets/arrow.svg)
 ```
 
 ### Start React
