@@ -40,13 +40,13 @@ code ./stacks/resources/site.ts
 ```ts
 import {
   ...
-  Auth,
+  Cognito,
 } from "@serverless-stack/resources";
 
 type CreateSiteOptions = {
   api: Api;
-  auth: Auth;
   bucket: Bucket;
+  auth: Cognito;
 };
 
 type CreateSite = (...) => ViteStaticSite;
