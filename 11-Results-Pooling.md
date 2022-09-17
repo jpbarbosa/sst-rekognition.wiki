@@ -120,3 +120,7 @@ export const Results: React.FC = () => {
   );
 };
 ```
+
+### Preview
+
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190880016-64f86376-5482-4463-aeeb-f99e65a8b967.png">
