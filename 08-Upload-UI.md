@@ -14,7 +14,8 @@ import { useAppContext } from "../contexts/AppContext";
 import { useUpload } from "../hooks/useUpload";
 import { Status } from "./Status";
 
-const { VITE_API_BUCKET_NAME, VITE_API_IDENTITY_POOL_ID } = import.meta.env;
+const { VITE_API_REGION, VITE_API_BUCKET_NAME, VITE_API_IDENTITY_POOL_ID } =
+  import.meta.env;
 
 const credentials = new AWS.CognitoIdentityCredentials({
   IdentityPoolId: VITE_API_IDENTITY_POOL_ID,
@@ -30,7 +31,7 @@ export const Upload: React.FC = () => {
   }, [uploadId]);
 
   const { uploading, uploadFile, uploadError, upload, resetState } = useUpload({
-    region: "us-east-2",
+    region: VITE_API_REGION,
     credentials,
     bucket: VITE_API_BUCKET_NAME,
   });
