@@ -31,6 +31,36 @@ export const createAuth: CreateAuth = (stack, { bucket }) => {
 };
 ```
 
+### Update site stack
+
+```bash
+code ./stacks/resources/site.ts
+```
+
+```ts
+import {
+  ...
+  Auth,
+} from "@serverless-stack/resources";
+
+type CreateSiteOptions = {
+  api: Api;
+  auth: Auth;
+  bucket: Bucket;
+};
+
+type CreateSite = (...) => ViteStaticSite;
+
+export const createSite: CreateSite = (stack: Stack, { ..., auth }) =>
+  new ViteStaticSite(stack, "site", {
+    path: "frontend",
+    environment: {
+      ...
+      VITE_API_IDENTITY_POOL_ID: String(auth.cdk.cfnIdentityPool?.ref),
+    },
+  });
+```
+
 ### Update resources index
 
 ```bash
