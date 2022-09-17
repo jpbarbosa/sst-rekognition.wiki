@@ -64,6 +64,7 @@ code ./frontend/src/components/Results.tsx
 
 ```tsx
 ...
+import { useAppContext } from "../contexts/AppContext";
 import { usePooling } from "../hooks/usePooling";
 
 type Result = {
@@ -73,6 +74,8 @@ type Result = {
 const poolingInterval = 3_000;
 
 export const Results: React.FC = () => {
+  const { uploadId, setSelectedItem } = useAppContext();
+
   ...
 
   const resultRef = useRef(result);
