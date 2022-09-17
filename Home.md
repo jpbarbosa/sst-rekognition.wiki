@@ -6,7 +6,7 @@
 * Screenshot: https://github.com/jpbarbosa/sst-rekognition/wiki/Screenshots
 * Screencast: coming soon
 
-Stet-by-Step Tutorial
+### Step-by-Step Tutorial
 
 1. [Setup Serverless Stack (SST)](wiki/01-Setup-SST)
 2. [Bucket, Queue, and Event Bus](wiki/02-Bucket-Queue-Event-Bus)
@@ -20,3 +20,9 @@ Stet-by-Step Tutorial
 10. [Results-UI](wiki/10-Results-UI)
 11. [Results-Pooling](wiki/11-Results-Pooling)
 12. [Labels-UI](wiki/12-Labels-UI)
+
+### Required Knowledge
+
+* AWS
+* TypeScript
+* React
