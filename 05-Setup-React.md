@@ -187,7 +187,7 @@ export const Status: React.FC<StatusProps> = ({ status }) => {
 ### Create/Change app component
 
 ```bash
-
+code ./frontend/src/App.tsx
 ```
 
 ```tsx
