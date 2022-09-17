@@ -88,7 +88,7 @@ npm install @serverless-stack/static-site-env axios moment vite-plugin-svgr
 ### Configure vite-plugin-svgr
 
 ```bash
-./frontend/vite.config.ts
+code ./frontend/vite.config.ts
 ```
 
 ```ts
