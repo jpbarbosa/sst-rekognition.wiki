@@ -83,6 +83,22 @@ npm create vite@latest frontend -- --template react-ts
 (cd ./frontend && npm install @serverless-stack/static-site-env axios moment vite-plugin-svgr)
 ```
 
+### Configure `run dev` to use SST 
+
+```bash
+code ./frontend/package.json
+```
+
+```json
+  ...
+  "scripts": {
+    "dev": "sst-env -- vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  ...
+```
+
 ### Configure vite-plugin-svgr
 
 ```bash
