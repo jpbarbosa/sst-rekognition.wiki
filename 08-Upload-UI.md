@@ -195,3 +195,30 @@ function App() {
 
 export default App;
 ```
+
+### Add upload component to the app
+
+```bash
+code ./frontend/src/App.tsx
+```
+
+```tsx
+import React from "react";
+import { Header } from "./components/Header";
+import { Upload } from "./components/Upload";
+
+function App() {
+  return (
+    <div id="app">
+      <AppContextProvider>
+        <Header />
+        <div className="content">
+          <Upload />
+        </div>
+      </AppContextProvider>
+    </div>
+  );
+}
+
+export default App;
+```
