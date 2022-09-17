@@ -152,7 +152,7 @@ export const Header: React.FC = () => {
 ### Create status component
 
 ```bash
-bash ./frontend/src/components/Status.tsx
+code ./frontend/src/components/Status.tsx
 ```
 
 ```tsx
