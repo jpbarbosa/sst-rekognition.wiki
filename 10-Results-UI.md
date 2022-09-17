@@ -200,3 +200,20 @@ function App() {
 
 export default App;
 ```
+
+### Results
+
+<table>
+  <tr>
+    <td>After Upload</td>
+    <td>After Manual Reload</td>
+  </tr>
+  <tr>
+    <td>
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190872114-476e9182-b955-407a-aea6-9e47def674a2.png">
+</td>
+    <td>
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190872123-67235991-1819-4100-a903-6d3a3132a122.png">
+</td>
+  </tr>
+</table>
