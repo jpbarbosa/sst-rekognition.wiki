@@ -109,7 +109,34 @@ export default defineConfig({
 ### Clean frontend directory
 
 ```bash
-...
+rm ./frontend/public/vite.svg
+rm ./frontend/src/assets/react.svg
+```
+
+### Update index
+
+```bash
+code ./frontend/index.html
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/rekognition.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SST Rekognition</title>
+  <meta name="description" content="An event-driven app to label images on top of AWS">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
 ```
 
 ### Create header component
@@ -204,4 +231,18 @@ function App() {
 }
 
 export default App;
-``` 
+```
+
+### Download required assets
+
+```
+wget -P ./frontend/public https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/public/rekognition.svg
+wget -P ./frontend/src/assets https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/src/assets/rekognition.svg
+wget -P ./frontend/src/assets https://github.com/jpbarbosa/sst-rekognition/blob/main/frontend/src/assets/arrow.svg
+```
+
+### Start React
+
+```
+(cd ./frontend && npm run dev)
+```
