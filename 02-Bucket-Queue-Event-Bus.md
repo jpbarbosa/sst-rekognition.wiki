@@ -2,7 +2,7 @@
 
 ### Diagram
 
-![Frame](https://user-images.githubusercontent.com/2099381/190880947-12c75cd6-b3ac-44a5-b7ed-f3b3a8e43bdc.svg)
+![Bucket, Queue, and Event Bus](https://user-images.githubusercontent.com/2099381/190881035-c364b97c-dd0e-4389-83d7-8bca2af022da.svg)
 
 ### Create bucket
 
