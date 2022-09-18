@@ -257,6 +257,12 @@ export default App;
 (cd ./frontend/src/assets && curl -OL https://raw.githubusercontent.com/jpbarbosa/sst-rekognition/main/frontend/src/assets/arrow.svg)
 ```
 
+### Deploy changes
+
+```bash
+npm start # or press ENTER to redeploy if SST is already running
+```
+
 ### Start React
 
 ```
