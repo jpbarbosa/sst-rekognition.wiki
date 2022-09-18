@@ -1,5 +1,9 @@
 # Setup React Frontend
 
+### Diagram
+
+![Frontend](https://user-images.githubusercontent.com/2099381/190881309-5355d9d6-7ccd-4f96-afa0-5ec6b51318fb.svg)
+
 ### Create frontend stack
 
 ```bash
