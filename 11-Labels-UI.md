@@ -46,7 +46,7 @@ export const Labels: React.FC = () => {
 };
 ```
 
-### Create labels item component
+### Create labels item
 
 ```bash
 code ./frontend/src/components/LabelsItem.tsx
@@ -79,7 +79,7 @@ export const LabelsItem: React.FC<LabelsItemProps> = ({ label }) => {
 };
 ```
 
-### Add labels component to the app
+### Add labels to the app
 
 ```bash
 code ./frontend/src/App.tsx
