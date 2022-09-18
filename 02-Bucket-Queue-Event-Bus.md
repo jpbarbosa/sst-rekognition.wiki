@@ -133,3 +133,10 @@ export function MyStack({ stack }: StackContext) {
   const bus = createBus(stack, { bucket, queue });
 }
 ```
+
+### Commit
+
+```bash
+git add .
+git commit -m "Bucket, Queue, and Event Bus"
+```
