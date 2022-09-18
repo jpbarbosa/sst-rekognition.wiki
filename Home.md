@@ -15,11 +15,11 @@
 5. [API Gateway](wiki/05-API-Gateway)
 6. [Setup React Frontend](wiki/06-Setup-React)
 7. [Context](wiki/07-Context)
-8. [Upload-UI](wiki/08-Upload-UI)
-9. [Cognito-Auth](wiki/09-Cognito-Auth)
-10. [Results-UI](wiki/10-Results-UI)
-11. [Labels-UI](wiki/11-Labels-UI)
-12. [Results-Pooling](wiki/12-Results-Pooling)
+8. [Upload UI](wiki/08-Upload-UI)
+9. [Cognito Auth](wiki/09-Cognito-Auth)
+10. [Results UI](wiki/10-Results-UI)
+11. [Labels UI](wiki/11-Labels-UI)
+12. [Results Pooling](wiki/12-Results-Pooling)
 
 ### Required Knowledge
 
