@@ -157,7 +157,7 @@ export function MyStack({ stack }: StackContext) {
 npm start # or press ENTER to redeploy if SST is already running
 ```
 
-### Test saving using SST Console
+### Test on SST Console
 
 ```
 open https://console.sst.dev/sst-rekognition/sst-jp/local
