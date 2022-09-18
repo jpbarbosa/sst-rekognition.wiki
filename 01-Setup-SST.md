@@ -30,7 +30,7 @@ npm install --save-dev @types/uuid
 
 ### Open Visual Studio Code
 
-```
+```bash
 code .
 ```
 
