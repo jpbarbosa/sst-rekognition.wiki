@@ -127,6 +127,25 @@ export const handler: SQSHandler = async (sqsEvent) => {
 };
 ```
 
+### Update stack
+
+```bash
+code ./stacks/MyStack.ts
+```
+
+```ts
+...
+import {
+  ...
+  createTable,
+} from "./resources";
+
+export function MyStack({ stack }: StackContext) {
+  ...
+  const table = createTable(stack);
+}
+```
+
 ### Deploy infrastructure changes
 
 ```bash
