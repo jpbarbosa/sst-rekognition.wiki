@@ -25,7 +25,7 @@ type CreateSiteOptions = {
 
 type CreateSite = (stack: Stack, options: CreateSiteOptions) => ViteStaticSite;
 
-export const createSite: CreateSite = (stack: Stack, { api, bucket }) =>
+export const createSite: CreateSite = (stack, { api, bucket }) =>
   new ViteStaticSite(stack, "site", {
     path: "frontend",
     environment: {
