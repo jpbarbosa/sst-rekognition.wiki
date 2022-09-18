@@ -44,11 +44,8 @@ code ./stacks/resources/index.ts
 ```
 
 ```ts
+...
 export * from "./api";
-export * from "./bucket";
-export * from "./bus";
-export * from "./queue";
-export * from "./table";
 ```
 
 ### Update stack
@@ -58,20 +55,14 @@ code ./stacks/MyStack.ts
 ```
 
 ```ts
-import { StackContext } from "@serverless-stack/resources";
+...
 import {
-  createBucket,
-  createTable,
-  createQueue,
-  createBus,
+  ...
   createApi,
 } from "./resources";
 
 export function MyStack({ stack }: StackContext) {
-  const bucket = createBucket(stack);
-  const table = createTable(stack);
-  const queue = createQueue(stack, { bucket, table });
-  const bus = createBus(stack, { bucket, queue });
+  ...
   const api = createApi(stack, { table });
 
   stack.addOutputs({
