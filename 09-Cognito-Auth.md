@@ -1,4 +1,4 @@
-# Auth
+# Cognito Auth
 
 ### Create auth stack
 
