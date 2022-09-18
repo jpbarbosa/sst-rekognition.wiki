@@ -117,7 +117,7 @@ export const handler = async (event: APIGatewayProxyHandlerV2) => {
 npm start # or press ENTER to redeploy if SST is already running
 ```
 
-### Preview
+### Invoke API on SST Console
 
 ```bash
 open https://console.sst.dev/sst-rekognition/sst-jp/local
