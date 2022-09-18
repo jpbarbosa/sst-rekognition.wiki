@@ -1,5 +1,9 @@
 # Bucket, Queue, and Event Bus
 
+### Diagram
+
+![Frame](https://user-images.githubusercontent.com/2099381/190880947-12c75cd6-b3ac-44a5-b7ed-f3b3a8e43bdc.svg)
+
 ### Create bucket
 
 ```bash
