@@ -111,6 +111,12 @@ export const handler = async (event: APIGatewayProxyHandlerV2) => {
 };
 ```
 
+### Deploy changes
+
+```bash
+npm start # or press ENTER to redeploy if SST is already running
+```
+
 ### Preview
 
 ```bash
