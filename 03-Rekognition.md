@@ -100,3 +100,10 @@ open https://console.sst.dev/sst-rekognition/sst-jp/local
 </td>
   </tr>
 <table>
+
+### Commit
+
+```bash
+git add .
+git commit -m "Rekognition"
+```
