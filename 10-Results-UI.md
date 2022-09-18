@@ -192,3 +192,10 @@ export default App;
 </td>
   </tr>
 </table>
+
+### Commit
+
+```bash
+git add .
+git commit -m "Results UI"
+```
