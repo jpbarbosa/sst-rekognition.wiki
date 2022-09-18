@@ -87,7 +87,6 @@ import { StackContext } from "@serverless-stack/resources";
 import {
   ...
   createAuth,
-  createSite,
 } from "./resources";
 
 export function MyStack({ stack }: StackContext) {
