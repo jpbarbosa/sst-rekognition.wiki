@@ -36,7 +36,7 @@ type CreateQueueOptions = { bucket: Bucket; table: Table };
 
 ...
 
-export const createQueue: CreateQueue = (stack: Stack, { bucket, table }) => {
+export const createQueue: CreateQueue = (stack, { bucket, table }) => {
   ...
 
   const queue = new Queue(stack, "queue", {
