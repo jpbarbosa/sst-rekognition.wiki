@@ -101,3 +101,10 @@ export function MyStack({ stack }: StackContext) {
 ### Retry upload
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190871577-b19494fd-c61a-449e-875b-830b650451f1.png">
+
+### Commit
+
+```bash
+git add .
+git commit -m "Cognito Auth"
+```
