@@ -84,7 +84,7 @@ The first start should take several minutes as many AWS resources need to be cre
 npm start
 ```
 
-### Test Rekognition using SST Console
+### Test on SST Console
 
 ```
 open https://console.sst.dev/sst-rekognition/sst-jp/local
