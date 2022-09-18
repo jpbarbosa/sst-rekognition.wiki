@@ -48,14 +48,13 @@ import {
 } from "@serverless-stack/resources";
 
 type CreateSiteOptions = {
-  api: Api;
-  bucket: Bucket;
+  ...
   auth: Cognito;
 };
 
 type CreateSite = (...) => ViteStaticSite;
 
-export const createSite: CreateSite = (stack: Stack, { ..., auth }) =>
+export const createSite: CreateSite = (stack, { ..., auth }) =>
   new ViteStaticSite(stack, "site", {
     path: "frontend",
     environment: {
