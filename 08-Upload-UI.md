@@ -7,7 +7,7 @@
 ### Create upload component
 
 ```bash
-code ./frontend/src/components/Upload.tsx 
+code ./frontend/src/components/Upload.tsx
 ```
 
 ```tsx
