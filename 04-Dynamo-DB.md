@@ -151,7 +151,7 @@ export function MyStack({ stack }: StackContext) {
 }
 ```
 
-### Deploy infrastructure changes
+### Deploy changes
 
 ```bash
 npm start # or press ENTER to redeploy if SST is already running
