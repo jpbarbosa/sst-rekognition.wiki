@@ -64,18 +64,12 @@ code ./services/functions/process.ts
 ```
 
 ```ts
-import {
-  S3ObjectCreatedNotificationEvent,
-  S3ObjectCreatedNotificationEventDetail,
-  SQSHandler,
-} from "aws-lambda";
-import { AWSError, DynamoDB, Rekognition, S3 } from "aws-sdk";
+...
+import { ..., DynamoDB } from "aws-sdk";
 
-const rekognition = new Rekognition();
+...
 
 const dynamoDb = new DynamoDB.DocumentClient();
-
-const s3 = new S3();
 
 const getLabels = async (...) => {
   ...
