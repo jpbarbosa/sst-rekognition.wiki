@@ -53,3 +53,11 @@ code ./sst.json
   "main": "stacks/index.ts"
 }
 ```
+
+### Commit
+
+```bash
+git init
+git add .
+git commit -m "Setup Serverless Stack (SST)"
+```
