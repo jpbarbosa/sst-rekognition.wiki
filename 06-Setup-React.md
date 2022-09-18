@@ -71,7 +71,7 @@ export function MyStack({ stack }: StackContext) {
 }
 ```
 
-### Create a new React app with Vite  
+### Create React app with Vite  
 
 ```bash
 npm create vite@latest frontend -- --template react-ts
@@ -265,7 +265,7 @@ npm start # or press ENTER to redeploy if SST is already running
 
 ### Start React
 
-```
+```bash
 (cd ./frontend && npm run dev)
 ```
 
