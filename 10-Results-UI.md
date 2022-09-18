@@ -152,10 +152,7 @@ code ./frontend/src/App.tsx
 ```
 
 ```tsx
-import React from "react";
-import { AppContextProvider } from "./contexts/AppContext";
-import { Header } from "./components/Header";
-import { Upload } from "./components/Upload";
+...
 import { Results } from "./components/Results";
 
 function App() {
