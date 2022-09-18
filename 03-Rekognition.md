@@ -1,5 +1,9 @@
 # Rekognition
 
+### Diagram
+
+![Rekognition](https://user-images.githubusercontent.com/2099381/190881019-b0a6d4b9-8907-459c-add5-1a25acb309f1.svg)
+
 ### Create Lambda function to process uploaded images
 
 ```bash
