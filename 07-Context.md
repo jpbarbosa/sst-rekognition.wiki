@@ -85,3 +85,10 @@ function App() {
 
 export default App;
 ```
+
+### Commit
+
+```bash
+git add .
+git commit -m "Context"
+```
