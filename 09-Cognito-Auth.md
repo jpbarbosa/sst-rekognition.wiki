@@ -97,6 +97,12 @@ export function MyStack({ stack }: StackContext) {
 }
 ```
 
+### Deploy changes
+
+```bash
+npm start # or press ENTER to redeploy if SST is already running
+```
+
 ### Retry upload
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190871577-b19494fd-c61a-449e-875b-830b650451f1.png">
