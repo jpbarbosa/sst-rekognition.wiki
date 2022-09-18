@@ -43,12 +43,8 @@ code ./stacks/resources/index.ts
 ```
 
 ```ts
-export * from "./api";
-export * from "./bucket";
-export * from "./bus";
-export * from "./queue";
+...
 export * from "./site";
-export * from "./table";
 ```
 
 ### Update stack
