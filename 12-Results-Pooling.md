@@ -137,3 +137,10 @@ export const Results: React.FC = () => {
     <td><img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190880554-e588a7e9-5e52-4c5e-a74e-6cde41efdf09.png"></td>
   </tr>
 </table>
+
+### Commit
+
+```bash
+git add .
+git commit -m "Results Pooling"
+```
