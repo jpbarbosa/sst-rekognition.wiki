@@ -4,7 +4,7 @@
 
 ![Rekognition](https://user-images.githubusercontent.com/2099381/190881019-b0a6d4b9-8907-459c-add5-1a25acb309f1.svg)
 
-### Create Lambda function to process uploaded images
+### Create function to process images
 
 ```bash
 code ./services/functions/process.ts
@@ -76,7 +76,7 @@ export const handler: SQSHandler = async (sqsEvent) => {
 };
 ```
 
-### Deploy the infrastructure
+### Deploy infrastructure
 
 The first start should take several minutes as many AWS resources need to be created (it has taken 10 minutes for me). Make sure to insert AWS credentials alias correctly according to your `~/.aws/credentials` file.
 
