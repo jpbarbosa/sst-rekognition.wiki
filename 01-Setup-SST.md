@@ -28,6 +28,12 @@ npm install --save-dev @types/uuid
   * `index.ts`
 * `types`
 
+### Open Visual Studio Code
+
+```
+code .
+```
+
 ### Ensure Prettier double quotes
 
 ```bash
