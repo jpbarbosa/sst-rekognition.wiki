@@ -54,7 +54,7 @@ code ./stacks/MyStack.ts
 ```
 
 ```ts
-import { StackContext } from "@serverless-stack/resources";
+...
 import {
   ...
   createSite,
