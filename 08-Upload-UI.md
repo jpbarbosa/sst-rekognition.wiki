@@ -201,17 +201,19 @@ function App() {
 export default App;
 ```
 
-### Start SST infrastructure and backend
+### Start SST and React
 
 ```bash
 npm start
 ```
 
-### Start React frontend and try to upload an image 
-
 ```bash
 (cd ./frontend && npm run dev)
 ```
+
+### Try to upload an image
+
+A credentials error will be throw, which will be addressed in the next chapter. 
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190870334-9caa4b1e-8433-440c-9f00-be51b2dbc614.png">
 
