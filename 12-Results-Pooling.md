@@ -123,4 +123,13 @@ export const Results: React.FC = () => {
 
 ### Preview
 
-<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190880016-64f86376-5482-4463-aeeb-f99e65a8b967.png">
+<table>
+  <tr>
+    <td>Pooling after upload</td>
+    <td>Updated results</td>
+  </tr>
+  <tr>
+    <td><img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190880016-64f86376-5482-4463-aeeb-f99e65a8b967.png"></td>
+    <td><img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190880554-e588a7e9-5e52-4c5e-a74e-6cde41efdf09.png"></td>
+  </tr>
+</table>
