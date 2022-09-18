@@ -1,5 +1,9 @@
 # API Gateway
 
+### Diagram
+
+![API Gateway](https://user-images.githubusercontent.com/2099381/190881135-427e9194-2798-4b68-8d2c-eda9605d1502.svg)
+
 ### Create API Gateway
 
 ```bash
