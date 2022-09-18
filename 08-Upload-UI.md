@@ -214,3 +214,10 @@ npm start
 ```
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190870334-9caa4b1e-8433-440c-9f00-be51b2dbc614.png">
+
+### Commit
+
+```bash
+git add .
+git commit -m "Upload UI"
+```
