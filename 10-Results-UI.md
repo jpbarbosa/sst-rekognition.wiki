@@ -26,9 +26,6 @@ export const Results: React.FC = () => {
     import.meta.env.VITE_API_URL
   );
 
-  const resultRef = useRef(result);
-  resultRef.current = result;
-
   useEffect(() => {
     fetchItems();
   }, []);
