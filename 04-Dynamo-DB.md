@@ -154,7 +154,7 @@ export function MyStack({ stack }: StackContext) {
 ### Deploy infrastructure changes
 
 ```bash
-npm start
+npm start # or press ENTER to redeploy if SST is already running
 ```
 
 ### Test saving using SST Console
