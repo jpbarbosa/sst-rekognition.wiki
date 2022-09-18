@@ -144,8 +144,10 @@ import {
 } from "./resources";
 
 export function MyStack({ stack }: StackContext) {
-  ...
+  const bucket = createBucket(stack);
   const table = createTable(stack);
+  const queue = createQueue(stack, { bucket, table });
+  const bus = createBus(stack, { bucket, queue });
 }
 ```
 
