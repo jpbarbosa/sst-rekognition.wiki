@@ -2,7 +2,7 @@
 
 ### Diagram
 
-![DynamoDB](https://user-images.githubusercontent.com/2099381/190881075-fbd7cc62-66a2-4e63-93c7-ccca0acec099.svg)
+![DynamoDB](https://user-images.githubusercontent.com/2099381/190881091-d4c53e9b-ee02-4c31-8da9-cda44fbad0aa.svg)
 
 ### Create DynamoDB
 
