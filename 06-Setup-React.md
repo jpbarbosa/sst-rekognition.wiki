@@ -267,3 +267,10 @@ export default App;
 ```
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190869087-e133e5c2-378c-4252-a77d-5c29690fb4ce.png">
+
+### Commit
+
+```bash
+git add .
+git commit -m "Setup React Frontend"
+```
