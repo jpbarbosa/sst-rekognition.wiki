@@ -104,9 +104,7 @@ const deleteImage = async (...) => {
 
 export const handler: SQSHandler = async (sqsEvent) => {
   sqsEvent.Records.forEach(async (record) => {
-    const { detail }: S3ObjectCreatedNotificationEvent = JSON.parse(
-      record.body
-    );
+    ...
     const { key } = detail.object;
     try {
       const labels = await getLabels(detail);
