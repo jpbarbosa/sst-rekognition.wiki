@@ -119,3 +119,7 @@ export const handler = async (event: APIGatewayProxyHandlerV2) => {
   }
 };
 ```
+
+### Preview
+
+<img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/190881537-907d687c-c1ff-4a9a-b045-d879091ced93.png">
