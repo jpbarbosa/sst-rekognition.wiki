@@ -1,5 +1,9 @@
 # Cognito Auth
 
+### Diagram
+
+![Upload UI](https://user-images.githubusercontent.com/2099381/190881330-891b344d-3a84-4257-9f4e-6a3cc9bb2990.svg)
+
 ### Create auth stack
 
 ```bash
