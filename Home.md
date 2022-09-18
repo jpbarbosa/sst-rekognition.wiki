@@ -3,7 +3,7 @@
 ### A guide to build an event-driven app to label images on top of AWS
 
 * GitHub: https://github.com/jpbarbosa/sst-rekognition
-* Screenshot: https://github.com/jpbarbosa/sst-rekognition/wiki/Screenshots
+* Screenshots: https://github.com/jpbarbosa/sst-rekognition/wiki/Screenshots
 * Screencast: coming soon
 
 ### Step-by-Step Tutorial
