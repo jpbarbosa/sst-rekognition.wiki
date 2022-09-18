@@ -57,7 +57,7 @@ export const Results: React.FC = () => {
 };
 ```
 
-### Create results item component
+### Create results item
 
 ```bash
 code ./frontend/src/components/ResultsItem.tsx
@@ -146,7 +146,7 @@ export const useFetch = <T>(url: string) => {
 };
 ```
 
-### Add results component to the app
+### Add results to the app
 
 ```bash
 code ./frontend/src/App.tsx
