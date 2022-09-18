@@ -119,6 +119,17 @@ export const handler: SQSHandler = async (sqsEvent) => {
 };
 ```
 
+### Update resources index
+
+```bash
+code ./stacks/resources/index.ts
+```
+
+```ts
+...
+export * from "./table";
+```
+
 ### Update stack
 
 ```bash
