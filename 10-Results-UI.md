@@ -1,5 +1,9 @@
 # Results UI
 
+### Diagram
+
+![Results UI](https://user-images.githubusercontent.com/2099381/190881348-5addd437-c18e-46bc-ad76-4ad4dc96a867.svg)
+
 ### Create results component
 
 ```bash
