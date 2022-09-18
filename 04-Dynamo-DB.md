@@ -159,3 +159,10 @@ open https://console.sst.dev/sst-rekognition/sst-jp/local
 ```
 
 <img width="1280" alt="image" src="https://user-images.githubusercontent.com/2099381/189547963-99730fcf-6941-4ac4-970a-768e5d7fef65.png">
+
+### Commit
+
+```bash
+git add .
+git commit -m "Dynamo DB"
+```
