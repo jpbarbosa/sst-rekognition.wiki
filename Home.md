@@ -25,4 +25,5 @@
 
 * AWS
 * TypeScript
-* React
+* React with Hooks
+* Event-drive Architecture
