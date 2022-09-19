@@ -4,7 +4,7 @@
 
 * GitHub: https://github.com/jpbarbosa/sst-rekognition
 * Screenshots: https://github.com/jpbarbosa/sst-rekognition/wiki/Screenshots
-* Screencast: coming soon
+* Screencast: https://youtu.be/kJV1s93LFTU (voiceover audio coming soon)
 
 ### Step-by-Step Tutorial
 
