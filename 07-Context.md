@@ -92,3 +92,7 @@ export default App;
 git add .
 git commit -m "Context"
 ```
+
+### Next step
+
+[Upload UI](08-Upload-UI)
