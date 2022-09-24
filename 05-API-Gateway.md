@@ -131,3 +131,7 @@ open https://console.sst.dev/sst-rekognition/sst-jp/local
 git add .
 git commit -m "API Gateway"
 ```
+
+### Next step
+
+[Setup React Frontend](06-Setup-React)
