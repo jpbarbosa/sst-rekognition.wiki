@@ -140,3 +140,7 @@ export function MyStack({ stack }: StackContext) {
 git add .
 git commit -m "Bucket, Queue, and Event Bus"
 ```
+
+### Next step
+
+[Rekognition](03-Rekognition)
