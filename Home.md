@@ -8,18 +8,18 @@
 
 ### Step-by-Step Tutorial
 
-1. [Setup Serverless Stack (SST)](wiki/01-Setup-SST)
-2. [Bucket, Queue, and Event Bus](wiki/02-Bucket-Queue-Event-Bus)
-3. [Rekognition](wiki/03-Rekognition)
-4. [Dynamo DB](wiki/04-Dynamo-DB)
-5. [API Gateway](wiki/05-API-Gateway)
-6. [Setup React Frontend](wiki/06-Setup-React)
-7. [Context](wiki/07-Context)
-8. [Upload UI](wiki/08-Upload-UI)
-9. [Cognito Auth](wiki/09-Cognito-Auth)
-10. [Results UI](wiki/10-Results-UI)
-11. [Labels UI](wiki/11-Labels-UI)
-12. [Results Pooling](wiki/12-Results-Pooling)
+1. [Setup Serverless Stack (SST)](01-Setup-SST)
+2. [Bucket, Queue, and Event Bus](02-Bucket-Queue-Event-Bus)
+3. [Rekognition](03-Rekognition)
+4. [Dynamo DB](04-Dynamo-DB)
+5. [API Gateway](05-API-Gateway)
+6. [Setup React Frontend](06-Setup-React)
+7. [Context](07-Context)
+8. [Upload UI](08-Upload-UI)
+9. [Cognito Auth](09-Cognito-Auth)
+10. [Results UI](10-Results-UI)
+11. [Labels UI](11-Labels-UI)
+12. [Results Pooling](12-Results-Pooling)
 
 ### Required Knowledge
 
