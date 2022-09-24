@@ -197,6 +197,6 @@ git add .
 git commit -m "Results UI"
 ```
 
-### Next Step
+### Next step
 
 [Labels UI](11-Labels-UI)
