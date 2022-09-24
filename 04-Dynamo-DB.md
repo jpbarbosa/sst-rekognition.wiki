@@ -171,3 +171,7 @@ open https://console.sst.dev/sst-rekognition/sst-jp/local
 git add .
 git commit -m "Dynamo DB"
 ```
+
+### Next step
+
+[API Gateway](05-API-Gateway)
