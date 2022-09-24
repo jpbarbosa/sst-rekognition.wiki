@@ -107,3 +107,7 @@ open https://console.sst.dev/sst-rekognition/sst-jp/local
 git add .
 git commit -m "Rekognition"
 ```
+
+### Next step
+
+[Dynamo DB](04-Dynamo-DB)
