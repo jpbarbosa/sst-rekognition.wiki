@@ -223,3 +223,7 @@ A credentials error will be throw, which will be addressed in the next chapter.
 git add .
 git commit -m "Upload UI"
 ```
+
+### Next step
+
+[Cognito Auth](09-Cognito-Auth)
