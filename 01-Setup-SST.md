@@ -67,3 +67,7 @@ git init
 git add .
 git commit -m "Setup Serverless Stack (SST)"
 ```
+
+### Next step
+
+[Bucket, Queue, and Event Bus](02-Bucket-Queue-Event-Bus)
