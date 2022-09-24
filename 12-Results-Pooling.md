@@ -144,3 +144,5 @@ export const Results: React.FC = () => {
 git add .
 git commit -m "Results Pooling"
 ```
+
+### Finish! 🏁
