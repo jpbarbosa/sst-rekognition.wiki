@@ -117,3 +117,7 @@ export default App;
 git add .
 git commit -m "Labels UI"
 ```
+
+### Next step
+
+[Results Pooling](12-Results-Pooling)
