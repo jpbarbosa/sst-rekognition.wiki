@@ -125,6 +125,7 @@ export default defineConfig({
 
 ```bash
 rm ./frontend/public/vite.svg
+rm ./frontend/src/App.css
 rm ./frontend/src/assets/react.svg
 ```
 
