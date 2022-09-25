@@ -11,7 +11,7 @@
 1. [Setup Serverless Stack (SST)](01-Setup-SST)
 2. [Bucket, Queue, and Event Bus](02-Bucket-Queue-Event-Bus)
 3. [Rekognition](03-Rekognition)
-4. [Dynamo DB](04-Dynamo-DB)
+4. [DynamoDB](04-DynamoDB)
 5. [API Gateway](05-API-Gateway)
 6. [Setup React Frontend](06-Setup-React)
 7. [Context](07-Context)
