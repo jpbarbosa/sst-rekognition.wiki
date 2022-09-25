@@ -110,4 +110,4 @@ git commit -m "Rekognition"
 
 ### Next step
 
-[Dynamo DB](04-DynamoDB)
+[DynamoDB](04-DynamoDB)
