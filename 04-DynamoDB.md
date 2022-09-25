@@ -1,4 +1,4 @@
-# Dynamo DB
+# DynamoDB
 
 ### Diagram
 
