@@ -82,6 +82,7 @@ export const Results: React.FC = () => {
 
   ...
 
+  // More info: https://medium.com/programming-essentials/how-to-access-the-state-in-settimeout-inside-a-react-function-component-39a9f031c76f
   const resultRef = useRef(result);
   resultRef.current = result;
 
