@@ -78,7 +78,7 @@ export const handler: SQSHandler = async (sqsEvent) => {
 
 ### Deploy infrastructure
 
-The first start should take several minutes as many AWS resources need to be created (it has taken 10 minutes for me). Make sure to insert AWS credentials alias correctly according to your `~/.aws/credentials` file.
+The first start should take several minutes as many AWS resources need to be created (it has taken 10 minutes for me). Make sure to insert the correct AWS profile name according to your `~/.aws/credentials` file.
 
 ```bash
 npm start
@@ -87,7 +87,7 @@ npm start
 ### Test on SST Console
 
 ```
-open https://console.sst.dev/sst-rekognition/sst-jp/local
+open https://console.sst.dev/sst-rekognition/YOUR_AWS_PROFILE/local
 ```
 
 <table>
