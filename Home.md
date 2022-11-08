@@ -1,6 +1,6 @@
 # SST Rekognition Tutorial
 
-### A guide to build an event-driven app to label images on top of AWS
+### A guide to build an event-driven app to label images on top of AWS using SST (Serverless Stack), TypeScript, and React.
 
 * GitHub: https://github.com/jpbarbosa/sst-rekognition
 * Screenshots: https://github.com/jpbarbosa/sst-rekognition/wiki/Screenshots
